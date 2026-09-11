@@ -1,0 +1,17 @@
+name = "calendar-engine-worker"
+main = "src/index.ts"
+compatibility_date = "2026-09-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+CALENDAR_ENCRYPTION_KEY = "super-secret-production-aes-256-encryption-key-change-me"
+GOOGLE_CLIENT_ID = ""
+GOOGLE_CLIENT_SECRET = ""
+MICROSOFT_CLIENT_ID = ""
+MICROSOFT_CLIENT_SECRET = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "calendar-engine-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "../../packages/calendar-engine/src/storage/migrations"

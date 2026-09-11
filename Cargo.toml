@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "crates/calendar-core"
+]
+resolver = "2"

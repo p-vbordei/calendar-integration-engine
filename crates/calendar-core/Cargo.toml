@@ -1,0 +1,21 @@
+[package]
+name = "calendar-core"
+version = "0.1.0"
+edition = "2021"
+description = "High-performance calendar engine: RFC 5545 iCalendar generation/parsing, RRULE expansion, and time interval availability arithmetic"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+chrono = { version = "0.4.38", default-features = false, features = ["std", "clock", "serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+wasm-bindgen = { version = "0.2.92", optional = true }
+
+[features]
+default = []
+wasm = ["dep:wasm-bindgen", "chrono/wasmbind"]
+
+[dev-dependencies]
+chrono = { version = "0.4.38", features = ["serde"] }

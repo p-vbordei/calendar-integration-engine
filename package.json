@@ -1,0 +1,14 @@
+{
+  "name": "calendar-integration-engine-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "test": "bun test --cwd packages/calendar-engine",
+    "test:rust": "cargo test",
+    "test:all": "cargo test && bun test --cwd packages/calendar-engine",
+    "build": "bun run --cwd packages/calendar-engine build"
+  }
+}
